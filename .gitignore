@@ -1,0 +1,28 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE and editor state
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build products and logs
+*.log
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep project source, config, and content assets tracked.
+!.gitignore
